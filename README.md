@@ -5,6 +5,11 @@ actions from your pocket. Portty is a small desktop command-line tool
 (`portty` + `portty-host`) that mirrors a terminal to a paired iPhone or Android
 device over an encrypted, peer-to-peer link.
 
+The phone app is on
+[Google Play](https://play.google.com/store/apps/details?id=com.corvuxmindware.portty)
+for Android 10 or newer. iOS in progress.
+Website and setup guide: <https://portty.pages.dev>.
+
 This repository hosts the **official release binaries** for Portty — the
 ready-to-run builds. Portty is **open source**: the source code is at
 [corvuxmindware/portty](https://github.com/corvuxmindware/portty).
@@ -58,7 +63,7 @@ brew install corvuxmindware/tap/portty
 curl -fsSL https://raw.githubusercontent.com/corvuxmindware/portty-releases/main/install.sh | sh
 ```
 
-**Homebrew on Linux** _(coming soon)_
+**Homebrew on Linux** (x86_64)
 ```sh
 brew install corvuxmindware/tap/portty
 ```
@@ -121,7 +126,8 @@ pairing your phone reconnects by itself.
 
 ## Support
 
-- Questions and bug reports: open an issue on this repository, or email
+- Questions and bug reports: open an issue at
+  [corvuxmindware/portty](https://github.com/corvuxmindware/portty/issues), or email
   **support@meetcorvux.com**.
 - Portty is developed by **Corvux Mindware Private Limited**.
 
